@@ -21,6 +21,13 @@ Personal health record app for past and current medications and appointments, al
 ### حاضر - إدارة الفصل - classroom management, macOS
 Classroom management app for teachers. Submitted to Apple and in review as of December 2026; not yet published.
 
+<p>
+  <img src="assets/hader/01-home.jpg" width="400" alt="Hader home screen">
+  <img src="assets/hader/02-live.jpg" width="400" alt="Hader live class attendance and participation">
+  <img src="assets/hader/03-grades.jpg" width="400" alt="Hader grade book">
+  <img src="assets/hader/05-reports.jpg" width="400" alt="Hader printable class report">
+</p>
+
 ### Me7war (محور) - iOS prototype, withdrawn for redevelopment
 Released in May 2026 with a working calendar module, the first part of a broader all-in-one personal platform concept organised by an AI assistant. Withdrawn for redevelopment because the full vision was unfinished.
 
