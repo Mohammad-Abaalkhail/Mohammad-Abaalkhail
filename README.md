@@ -11,6 +11,13 @@ Personal health record app for past and current medications and appointments, al
 
 [View on the App Store](https://apps.apple.com/app/id6839890487)
 
+<p>
+  <img src="assets/dawaee/01_call.jpg" width="200" alt="Dawaee reminder call screen">
+  <img src="assets/dawaee/02_home.jpg" width="200" alt="Dawaee home screen">
+  <img src="assets/dawaee/03_add.jpg" width="200" alt="Dawaee add medicine screen">
+  <img src="assets/dawaee/06_export.jpg" width="200" alt="Dawaee PDF report export screen">
+</p>
+
 ### حاضر - إدارة الفصل - classroom management, macOS
 Classroom management app for teachers. Submitted to Apple and in review as of December 2026; not yet published.
 
