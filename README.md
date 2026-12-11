@@ -22,7 +22,7 @@ Personal health record app for past and current medications and appointments, al
 Classroom management app for teachers. Submitted to Apple and in review as of December 2026; not yet published.
 
 <p>
-  <img src="assets/hader/07-privacy.jpg" width="400" alt="Hader home screen, works offline with data kept on the device">
+  <img src="assets/hader/01-home.jpg" width="400" alt="Hader home screen">
   <img src="assets/hader/02-live.jpg" width="400" alt="Hader live class attendance and participation">
   <img src="assets/hader/03-grades.jpg" width="400" alt="Hader grade book">
   <img src="assets/hader/05-reports.jpg" width="400" alt="Hader printable class report">
