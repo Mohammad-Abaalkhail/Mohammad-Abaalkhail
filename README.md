@@ -24,6 +24,13 @@ Classroom management app for teachers. Submitted to Apple and in review as of De
 ### Me7war (محور) - iOS prototype, withdrawn for redevelopment
 Released in May 2026 with a working calendar module, the first part of a broader all-in-one personal platform concept organised by an AI assistant. Withdrawn for redevelopment because the full vision was unfinished.
 
+<p>
+  <img src="assets/mahwar/02_home.jpg" width="200" alt="Mahwar home screen">
+  <img src="assets/mahwar/03_today.jpg" width="200" alt="Mahwar today's events">
+  <img src="assets/mahwar/04_month.jpg" width="200" alt="Mahwar month calendar">
+  <img src="assets/mahwar/05_new_event.jpg" width="200" alt="Mahwar new event form">
+</p>
+
 ### VYouth - smart volunteer platform, graduation project
 Platform concept connecting volunteers, organizations, and events. Core built with AI-assisted tools and presented at national and international tech exhibitions.
 
