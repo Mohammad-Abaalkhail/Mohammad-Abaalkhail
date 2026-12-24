@@ -18,7 +18,7 @@ Personal health record app for past and current medications and appointments, al
   <img src="assets/dawaee/06_export.jpg" width="200" alt="Dawaee PDF report export screen">
 </p>
 
-### حاضر - إدارة الفصل - classroom management, macOS
+### Hader (حاضر - إدارة الفصل) - classroom management, macOS
 Classroom management app for teachers. Submitted to Apple and in review as of December 2026; not yet published.
 
 <p>
@@ -32,15 +32,22 @@ Classroom management app for teachers. Submitted to Apple and in review as of De
 Released in May 2026 with a working calendar module, the first part of a broader all-in-one personal platform concept organised by an AI assistant. Withdrawn for redevelopment because the full vision was unfinished.
 
 <p>
-  <img src="assets/mahwar/02_home.jpg" width="200" alt="Mahwar home screen">
-  <img src="assets/mahwar/03_today.jpg" width="200" alt="Mahwar today's events">
-  <img src="assets/mahwar/04_month.jpg" width="200" alt="Mahwar month calendar">
-  <img src="assets/mahwar/05_new_event.jpg" width="200" alt="Mahwar new event form">
+  <img src="assets/mahwar/02_home.jpg" width="200" alt="Me7war home screen">
+  <img src="assets/mahwar/03_today.jpg" width="200" alt="Me7war today's events">
+  <img src="assets/mahwar/04_month.jpg" width="200" alt="Me7war month calendar">
+  <img src="assets/mahwar/05_new_event.jpg" width="200" alt="Me7war new event form">
 </p>
 
 ### VYouth - smart volunteer platform, graduation project
 Platform concept connecting volunteers, organizations, and events. Core built with AI-assisted tools and presented at national and international tech exhibitions.
 
+### Effectcraft-Video - Claude Code plugin, published
+AI-agent skill/plugin that edits video inside EffectCraft from a plain-language description: cuts, Arabic/RTL captions, motion graphics, colour and effects. Free and open source (MIT).
+
+[View on GitHub](https://github.com/Mohammad-Abaalkhail/effectcraft-video) · [View on Agensi](https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing)
+
 ## Links
-- [Social Media](https://mabaalkhail.carrd.co/)
+- [Personal links](https://mabaalkhail.carrd.co)
+- [LinkedIn](https://www.linkedin.com/in/mohammad-abaalkhail)
 - [Dawaee on the App Store](https://apps.apple.com/app/id6839890487)
+- [Effectcraft-Video on Agensi](https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing)
