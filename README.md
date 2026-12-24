@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" alt="Mohammad Ahmad Abaalkhail — AI-Assisted App Builder" width="100%">
+  <img src="assets/banner.png" alt="Mohammad Ahmad Abaalkhail — AI-Assisted App Builder" width="100%">
 </p>
 
 <h3 align="center">Building Arabic apps with AI-assisted tools</h3>
@@ -57,6 +57,7 @@
 <p align="center">
   <b>Links:</b>
   <a href="https://mabaalkhail.carrd.co">Personal links</a> ·
+  <a href="https://mohammad-abaalkhail.github.io">Website</a> ·
   <a href="https://www.linkedin.com/in/mohammad-abaalkhail">LinkedIn</a> ·
   <a href="https://apps.apple.com/app/id6839890487">Dawaee on the App Store</a> ·
   <a href="https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing">Effectcraft-Video on Agensi</a>
