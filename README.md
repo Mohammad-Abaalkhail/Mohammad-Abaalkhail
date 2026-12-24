@@ -1,53 +1,63 @@
-# Mohammad Ahmad Abaalkhail
+<p align="center">
+  <img src="assets/banner.gif" alt="Mohammad Ahmad Abaalkhail — AI-Assisted App Builder" width="100%">
+</p>
 
-AI-Assisted App Builder and trainee teacher in Kuwait. Computer Education graduate from PAAET (GPA 3.99/4.00).
+<h3 align="center">Building Arabic apps with AI-assisted tools</h3>
 
-I build Arabic apps using AI-assisted development tools. My focus is product design, Arabic user experience, testing, and App Store release management, rather than writing code manually. I studied the fundamentals of PHP, MySQL, Java, and C++ academically.
+<p align="center">
+  Product design, Arabic UX, testing, and App Store releases.<br>
+  Computer Education graduate from PAAET (GPA 3.99/4.00) and trainee teacher in Kuwait.<br>
+  I studied the fundamentals of PHP, MySQL, Java, and C++ academically.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Swift%20%2F%20SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift / SwiftUI">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+</p>
 
 ## Apps & Projects
 
-### Dawaee (دوائي) - iOS, published
-Personal health record app for past and current medications and appointments, allergies and health information, with reminder calls that read the medicine and dose aloud. Fully offline: all data stays on the phone, with no server and no data collection.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3><a href="https://apps.apple.com/app/id6839890487">Dawaee (دوائي)</a></h3>
+      <p>iOS · Published on the App Store</p>
+      <img src="assets/dawaee/01_call.jpg" width="150" alt="Dawaee reminder call screen">
+      <p>Personal health record for medications, appointments, and allergies, with reminder calls that read the medicine and dose aloud. Fully offline: all data stays on the phone.</p>
+    </td>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/Mohammad-Abaalkhail/effectcraft-video">Effectcraft-Video</a></h3>
+      <p>Claude Code plugin · Free on <a href="https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing">Agensi</a></p>
+      <img src="assets/effectcraft-card.png" width="380" alt="Effectcraft-Video">
+      <p>AI-agent skill/plugin that edits video inside EffectCraft from a plain-language description: cuts, Arabic/RTL captions, motion graphics, colour and effects. Free and open source (MIT).</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>Hader (حاضر - إدارة الفصل)</h3>
+      <p>macOS · Submitted to Apple, in review as of December 2026</p>
+      <img src="assets/hader/01-home.jpg" width="380" alt="Hader home screen">
+      <p>Classroom management for teachers: attendance, participation, grade book, and printable reports.</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>Me7war (محور)</h3>
+      <p>iOS prototype · Withdrawn for redevelopment</p>
+      <img src="assets/mahwar/02_home.jpg" width="150" alt="Me7war home screen">
+      <p>Released in May 2026 with a working calendar module, the first part of a broader all-in-one personal platform organised by an AI assistant. Withdrawn because the full vision was unfinished.</p>
+    </td>
+  </tr>
+</table>
 
-[View on the App Store](https://apps.apple.com/app/id6839890487)
-
-<p>
-  <img src="assets/dawaee/01_call.jpg" width="200" alt="Dawaee reminder call screen">
-  <img src="assets/dawaee/02_home.jpg" width="200" alt="Dawaee home screen">
-  <img src="assets/dawaee/03_add.jpg" width="200" alt="Dawaee add medicine screen">
-  <img src="assets/dawaee/06_export.jpg" width="200" alt="Dawaee PDF report export screen">
+<p align="center">
+  <b>VYouth</b> — smart volunteer platform connecting volunteers, organizations, and events. Graduation project, presented at national and international tech exhibitions.
 </p>
 
-### Hader (حاضر - إدارة الفصل) - classroom management, macOS
-Classroom management app for teachers. Submitted to Apple and in review as of December 2026; not yet published.
-
-<p>
-  <img src="assets/hader/01-home.jpg" width="400" alt="Hader home screen">
-  <img src="assets/hader/02-live.jpg" width="400" alt="Hader live class attendance and participation">
-  <img src="assets/hader/03-grades.jpg" width="400" alt="Hader grade book">
-  <img src="assets/hader/05-reports.jpg" width="400" alt="Hader printable class report">
+<p align="center">
+  <b>Links:</b>
+  <a href="https://mabaalkhail.carrd.co">Personal links</a> ·
+  <a href="https://www.linkedin.com/in/mohammad-abaalkhail">LinkedIn</a> ·
+  <a href="https://apps.apple.com/app/id6839890487">Dawaee on the App Store</a> ·
+  <a href="https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing">Effectcraft-Video on Agensi</a>
 </p>
-
-### Me7war (محور) - iOS prototype, withdrawn for redevelopment
-Released in May 2026 with a working calendar module, the first part of a broader all-in-one personal platform concept organised by an AI assistant. Withdrawn for redevelopment because the full vision was unfinished.
-
-<p>
-  <img src="assets/mahwar/02_home.jpg" width="200" alt="Me7war home screen">
-  <img src="assets/mahwar/03_today.jpg" width="200" alt="Me7war today's events">
-  <img src="assets/mahwar/04_month.jpg" width="200" alt="Me7war month calendar">
-  <img src="assets/mahwar/05_new_event.jpg" width="200" alt="Me7war new event form">
-</p>
-
-### VYouth - smart volunteer platform, graduation project
-Platform concept connecting volunteers, organizations, and events. Core built with AI-assisted tools and presented at national and international tech exhibitions.
-
-### Effectcraft-Video - Claude Code plugin, published
-AI-agent skill/plugin that edits video inside EffectCraft from a plain-language description: cuts, Arabic/RTL captions, motion graphics, colour and effects. Free and open source (MIT).
-
-[View on GitHub](https://github.com/Mohammad-Abaalkhail/effectcraft-video) · [View on Agensi](https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing)
-
-## Links
-- [Personal links](https://mabaalkhail.carrd.co)
-- [LinkedIn](https://www.linkedin.com/in/mohammad-abaalkhail)
-- [Dawaee on the App Store](https://apps.apple.com/app/id6839890487)
-- [Effectcraft-Video on Agensi](https://www.agensi.io/skills/effectcraft-video-arabic-caption-video-editing)
