@@ -42,5 +42,5 @@ Released in May 2026 with a working calendar module, the first part of a broader
 Platform concept connecting volunteers, organizations, and events. Core built with AI-assisted tools and presented at national and international tech exhibitions.
 
 ## Links
-- [LinkedIn](https://www.linkedin.com/in/mohammad-abaalkhail)
+- [Social Media](https://mabaalkhail.carrd.co/)
 - [Dawaee on the App Store](https://apps.apple.com/app/id6839890487)
