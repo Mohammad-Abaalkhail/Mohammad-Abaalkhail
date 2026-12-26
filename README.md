@@ -56,7 +56,7 @@
 
 <p align="center">
   <b>Links:</b>
-  <a href="https://mabaalkhail.carrd.co">Personal links</a> ·
+  <a href="https://mohammad-abaalkhail.github.io/links/">Personal links</a> ·
   <a href="https://mohammad-abaalkhail.github.io">Website</a> ·
   <a href="https://www.linkedin.com/in/mohammad-abaalkhail">LinkedIn</a> ·
   <a href="https://apps.apple.com/app/id6839890487">Dawaee on the App Store</a> ·
